@@ -2416,7 +2416,7 @@ entries:
     created: "2026-12-17T16:34:28.970167+05:30"
     description: Helm chart creates a deployment, service, hpa for a service along
       with serviceMonitor etc
-    digest: 04c432f1dcda3eed8bcad2d8f8567a09a035baeeb186119c6270da61b004c2f2
+    digest: 09480500ae5bbe1db4754bf566bc24a873356343b1bd4c69d8812292acbd5dd7
     icon: https://zop.dev/logo.png
     maintainers:
     - name: ZopDev
